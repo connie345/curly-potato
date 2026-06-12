@@ -1,0 +1,7 @@
+python - <<'PY'
+import socket
+host="content-manager"
+port=8000  # change this
+socket.create_connection((host, port), timeout=5)
+print("connected")
+PY
